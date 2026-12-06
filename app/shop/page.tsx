@@ -1,0 +1,2 @@
+import ProductCard from '@/components/ProductCard';import {products} from '@/lib/products';
+export default function Shop(){return <main className="shell py-16"><p className="eyebrow muted mb-4">TYGA essentials</p><h1 className="display text-[64px] md:text-[90px]">SHOP ALL.</h1><p className="text-sm muted mt-5 mb-12">Considered pieces. Everyday purpose.</p><div className="grid grid-cols-2 md:grid-cols-4 gap-x-4 md:gap-x-6 gap-y-10">{products.map(p=><ProductCard key={p.id} product={p}/>)}</div></main>}
